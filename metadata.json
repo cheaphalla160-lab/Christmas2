@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Word Quiz",
+  "description": "小学英语圣诞单词课堂疑问视频播放器：6张固定插画随机提问 What's this?，10秒醒目倒计时并公布答案，支持3至5分钟自动编排与全屏放映。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
